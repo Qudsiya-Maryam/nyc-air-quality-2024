@@ -1,0 +1,127 @@
+
+# NYC Air Quality Analysis (2024)
+
+## Project Overview
+
+This graduate-level data science project investigates air pollution patterns across New York City's five boroughs and 42 United Hospital Fund (UHF42) neighborhoods.
+
+The analysis focuses on fine particulate matter (PM2.5) and nitrogen dioxide (NO2), examining geographic differences, seasonal variations, and relationships between pollutants using R.
+
+## Project Objectives
+
+- Analyze annual and seasonal air pollution patterns.
+- Compare PM2.5 concentrations across NYC boroughs.
+- Examine the relationship between PM2.5 and NO2.
+- Develop a reproducible data cleaning and visualization workflow.
+
+## Dataset
+
+- Geographic coverage: 42 UHF42 neighborhoods
+- Boroughs: Bronx, Brooklyn, Manhattan, Queens, and Staten Island
+- Analysis year: 2024
+- Pollutants: PM2.5 and NO2
+- Data source: Course-provided datasets hosted on GitHub
+
+## Tools and Technologies
+
+- R
+- RStudio
+- Tidyverse
+- GitHub
+
+## Technical Skills and R Implementation
+
+### R Packages
+
+- tidyverse — data manipulation and analysis
+- dplyr — filtering, joining, grouping, and summarization
+- tidyr — data restructuring and column separation
+- readr — CSV file import and export
+- stringr — string manipulation
+- janitor — column name standardization
+- ggplot2 — statistical data visualization
+
+### R Programming Concepts
+
+- Variables and data structures
+- Named vectors
+- For loops
+- Conditional logic
+- Native R pipe operator
+- Function calls
+- Logical expressions
+- Missing-value handling
+- Automated file downloading
+- Relative file paths
+
+### Data Cleaning and Transformation
+
+- Combining multiple datasets
+- Duplicate removal
+- Column name standardization
+- Delimiter-based column separation
+- String trimming
+- Relational joins using multiple keys
+- Conditional filtering
+- Feature engineering
+- Geographic classification
+- Data quality validation
+
+### R Functions and Methods
+
+- download.file(), dir.create(), file.path()
+- read_csv(), write_csv()
+- glimpse(), nrow(), distinct()
+- bind_rows(), left_join()
+- clean_names(), separate_wider_delim()
+- mutate(), across(), str_trim()
+- filter(), select(), case_when(), between()
+- group_by(), summarize(), arrange()
+- count(), n_distinct()
+- median(), min(), max()
+- reorder()
+
+### Statistical and Analytical Concepts
+
+- Exploratory data analysis (EDA)
+- Descriptive statistics
+- Median, minimum, and maximum
+- Distribution analysis
+- Seasonal comparisons
+- Geographic comparative analysis
+- Bivariate relationship visualization
+
+### Data Visualization
+
+- Boxplots using geom_boxplot()
+- Scatterplots using geom_point()
+- Multi-panel visualization using facet_wrap()
+- Comparative visualization using facet_grid()
+- Custom color palettes
+- Category ordering
+- Axis scaling and plot customization
+
+## Key Findings
+
+- Manhattan had the highest median annual PM2.5 concentration, followed by the Bronx.
+- Queens had the lowest median annual PM2.5 concentration.
+- Seasonal differences were observed in PM2.5 and NO2 concentrations.
+- The analysis highlighted geographic variation in air pollution across NYC neighborhoods.
+
+## Reproducibility
+
+The R script automatically downloads the required datasets, creates a local data directory, performs data cleaning and transformation, generates statistical summaries, and produces visualizations.
+
+An internet connection and the required R packages are necessary to run the script.
+
+## Academic Context
+
+- Graduate Group Project
+- MA610 – Introduction to Data Science
+- Master of Science in Data Science
+- Southeast Missouri State University
+- Fall 2026
+
+## Contributor
+
+Qudsiya Maryam Shaikh — Graduate Group Project Contributor
